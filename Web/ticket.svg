@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="370" height="200" viewBox="0 0 370 200">
+<defs>
+<pattern id="dots" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".95" fill="#b47500" opacity=".29"/></pattern>
+<linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset="1" stop-color="white"/></linearGradient>
+<mask id="f"><path fill="url(#fade)" d="M0 0h370v200H0z"/></mask>
+<pattern id="bar" width="17" height="40" patternUnits="userSpaceOnUse"><path d="M0 0h1v40H0zM3 0h2v40H3zM6 0h1v40H6zM9 0h4v40H9zM15 0h1v40h-1z" fill="#292923"/></pattern>
+<filter id="shadow" x="-30%" y="-30%" width="180%" height="180%"><feDropShadow dx="-2" dy="7" stdDeviation="6" flood-color="#7b4a00" flood-opacity=".22"/></filter>
+<path id="air" d="M-1 -13 Q0 -16 1 -13 L2.1 -4 L12 3 L12 5 L2 2 L1.5 9 L5 12 L5 13 L0 12 L-5 13 L-5 12 L-1.5 9 L-2 2 L-12 5 L-12 3 L-2.1 -4 Z"/>
+</defs>
+<path fill="url(#dots)" mask="url(#f)" d="M0 0h370v200H0z"/>
+<g fill="none" stroke="#5d4505" stroke-width="1.5" stroke-dasharray="5 6" stroke-linecap="round">
+<path d="M4 174C90 160 77 18 37 71S88 149 175 51M297 152Q381 177 356 88"/>
+</g>
+<g transform="translate(345,71) rotate(-35) scale(1.35)" fill="#28271d"><use href="#air"/></g>
+<g filter="url(#shadow)" transform="translate(73,51) rotate(-10 116 56)">
+<path d="M9 0H174a6 6 0 0 0 12 0H226Q235 0 235 9V105Q235 114 226 114H186a6 6 0 0 0 -12 0H9Q0 114 0 105V9Q0 0 9 0" fill="#fffdf7"/>
+<path d="M9 0H174a6 6 0 0 0 12 0H226Q235 0 235 9V24H0V9Q0 0 9 0" fill="#262722"/>
+<path stroke="#bebbaa" stroke-dasharray="4 3" d="M180 7V107"/>
+<g font-family="Helvetica Neue, sans-serif" fill="#24251f">
+<text x="14" y="16" font-size="9" font-weight="700" fill="#fff" letter-spacing="1.4">BOARDING PASS</text>
+<use href="#air" fill="#ffce39" transform="translate(207 12) rotate(55) scale(.6)"/>
+<g font-size="26" font-weight="800" letter-spacing="-.8"><text x="14" y="60">BER</text><text x="120" y="60">LIS</text></g>
+<use href="#air" transform="translate(93 51) rotate(90) scale(.77)"/>
+<path stroke="#dedccc" d="M14 72H165"/>
+<g font-size="7.5" fill="#817e72" font-weight="600" letter-spacing="1"><text x="15" y="86">FLIGHT</text><text x="81" y="86">GATE</text><text x="133" y="86">SEAT</text></g>
+<g font-size="12" font-weight="700"><text x="15" y="101">CU 802</text><text x="81" y="101">B12</text><text x="133" y="101">14A</text></g>
+<path fill="url(#bar)" transform="translate(224 34) rotate(90)" d="M0 0H70V33H0z"/>
+</g></g>
+<g transform="translate(284 144) rotate(11)" filter="url(#shadow)">
+<circle r="28" fill="#fffdf5"/><circle r="24" fill="#bde7b7"/><path d="M-11 0l8 8 15-17" stroke="#204d2a" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g></svg>
