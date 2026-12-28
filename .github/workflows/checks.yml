@@ -1,0 +1,16 @@
+name: Checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: macos-26
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run checks
+        run: |
+          bash Tests/check.sh
+          node --check Web/app.js
+          ./build.sh
+          codesign --verify --strict Cue.app
